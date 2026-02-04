@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="img/clear.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container">
+      <header class="app-header">
+        <h1 class="app-title">Weather App</h1>
+        <p class="app-subtitle">Get real-time weather information</p>
+      </header>
+      
+      <main class="card">
+        <section class="search-section">
+          <div class="search">
+            <input 
+              type="text" 
+              placeholder="Search for a city..." 
+              spellcheck="false" 
+              aria-label="Enter city name"
+            />
+            <button aria-label="Search weather">
+              <img src="img/search.png" alt="Search" />
+            </button>
+          </div>
+          <div class="error" role="alert">
+            <p>❌ City not found. Please try again.</p>
+          </div>
+        </section>
+        
+        <section class="weather" role="main">
+          <div class="weather-main">
+            <img src="img/rain.png" class="weather-icon" alt="Weather condition" />
+            <div class="temperature-info">
+              <h2 class="temp">22°C</h2>
+              <h3 class="city">New York</h3>
+              <p class="weather-desc">Partly Cloudy</p>
+            </div>
+          </div>
+          
+          <div class="weather-details">
+            <div class="detail-card">
+              <div class="detail-icon">
+                <img src="img/humidity.png" alt="Humidity" />
+              </div>
+              <div class="detail-info">
+                <p class="humidity">50%</p>
+                <p class="detail-label">Humidity</p>
+              </div>
+            </div>
+            <div class="detail-card">
+              <div class="detail-icon">
+                <img src="img/wind.png" alt="Wind Speed" />
+              </div>
+              <div class="detail-info">
+                <p class="wind">15 km/h</p>
+                <p class="detail-label">Wind Speed</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
